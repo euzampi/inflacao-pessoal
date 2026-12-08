@@ -2,7 +2,7 @@
 
 App web que calcula a **inflação pessoal** de cada um: você informa quanto gasta por mês em cada área (mercado, aluguel, transporte, faculdade...) e o app compara com o **IPCA oficial** e com o rendimento da **Selic**.
 
-**👉 Teste o app: [link do Streamlit]**
+**👉 Teste o app: https://inflacao-persona.streamlit.app/**
 
 ![App](imagens/app.png)
 
